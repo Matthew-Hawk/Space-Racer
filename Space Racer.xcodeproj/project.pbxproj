@@ -471,6 +471,8 @@
 				<string>YES</string>
 				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
 				<string>Space Racer</string>
+				<key>INFOPLIST_KEY_UIApplicationSceneManifest_Generation</key>
+				<string>YES</string>
 				<key>INFOPLIST_KEY_UILaunchScreen_Generation</key>
 				<string>YES</string>
 				<key>INFOPLIST_KEY_UISupportedInterfaceOrientations</key>
@@ -575,6 +577,8 @@
 				<string>YES</string>
 				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
 				<string>Space Racer</string>
+				<key>INFOPLIST_KEY_UIApplicationSceneManifest_Generation</key>
+				<string>YES</string>
 				<key>INFOPLIST_KEY_UILaunchScreen_Generation</key>
 				<string>YES</string>
 				<key>INFOPLIST_KEY_UISupportedInterfaceOrientations</key>
