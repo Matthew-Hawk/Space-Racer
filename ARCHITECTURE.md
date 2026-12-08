@@ -1,6 +1,6 @@
-# Proposed architecture
+# Architecture
 
-SwiftUI owns navigation, safe-area overlays, settings and results. A coordinator retains exactly one GameSession and GameScene for the active run. SpriteView hosts that scene throughout SwiftUI view updates.
+SwiftUI owns navigation, safe-area overlays, settings and results. Flight retains a GameScene, which owns the authoritative GameSession. Flight publishes a snapshot when the HUD or run phase changes. SpriteView hosts that scene throughout SwiftUI view updates.
 
 GameScene translates touch deltas into horizontal steering, advances a bounded simulation delta, positions sprites and delivers SpriteKit contact events. GameSession applies damage, invulnerability, kill credit and scoring using entity IDs so repeat contacts cannot grant the same kill twice. Publish HUD changes only when displayed values change.
 

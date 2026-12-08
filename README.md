@@ -6,7 +6,7 @@ Space Racer is a portrait, offline iPhone arcade shooter. Drag to steer, fire au
 
 ## Development status
 
-Phase 0 establishes the design and development plan. The local directory and GitHub repository were empty at intake. The first buildable Xcode project is scheduled for Phase 1.
+The Phase 1 prototype is playable. Drag horizontally anywhere on the field. Each Scout destroyed earns 100 points. Three spaced hits end the run. Tap Play Again for a fresh ship.
 
 ## Development environment
 
@@ -16,7 +16,7 @@ Target iOS 16.0 for the first slice. It supports SwiftUI SpriteView, SpriteKit, 
 
 ## Running the first slice
 
-Once Phase 1 lands, open the Space Racer Xcode project, select the app scheme and iPhone 17e simulator, and press Command-R. Use Command-U for tests. For now, verify the toolchain with:
+Open **Space Racer.xcodeproj**, choose the **Space Racer** scheme and iPhone 17e simulator, then press Command-R. Press Command-U for the logic and UI tests. To check your local toolchain, run
 
 ```sh
 xcodebuild -version

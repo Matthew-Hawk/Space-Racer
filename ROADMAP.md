@@ -1,6 +1,6 @@
 # Milestones
 
-Phase 0 completed the environment inventory, reference source review and technical plan. Phase 1 awaits product-owner approval.
+Phase 0 completed the environment inventory, reference source review and technical plan. Phase 1 implements the first playable slice. Owner playtesting is next.
 
 ## First playable slice
 

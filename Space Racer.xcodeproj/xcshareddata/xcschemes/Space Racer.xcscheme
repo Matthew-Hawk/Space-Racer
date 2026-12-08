@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Scheme version="1.7">
+  <BuildAction buildImplicitDependencies="YES">
+    <BuildActionEntries>
+      <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES">
+        <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="414F7B95BB4BF60D6D081AF2" BlueprintName="SpaceRacer" BuildableName="SpaceRacer.app" ReferencedContainer="container:Space Racer.xcodeproj" />
+      </BuildActionEntry>
+    </BuildActionEntries>
+  </BuildAction>
+  <TestAction buildConfiguration="Debug">
+    <Testables>
+      <TestableReference skipped="NO">
+        <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="4A94B244BD167669FE8CCB78" BlueprintName="SpaceRacerTests" BuildableName="SpaceRacerTests.xctest" ReferencedContainer="container:Space Racer.xcodeproj" />
+      </TestableReference>
+      <TestableReference skipped="NO">
+        <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="F6573CDDAF4CC2E88FD7FE21" BlueprintName="SpaceRacerUITests" BuildableName="SpaceRacerUITests.xctest" ReferencedContainer="container:Space Racer.xcodeproj" />
+      </TestableReference>
+    </Testables>
+  </TestAction>
+  <LaunchAction buildConfiguration="Debug">
+    <BuildableProductRunnable runnableDebuggingMode="0">
+      <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="414F7B95BB4BF60D6D081AF2" BlueprintName="SpaceRacer" BuildableName="SpaceRacer.app" ReferencedContainer="container:Space Racer.xcodeproj" />
+    </BuildableProductRunnable>
+  </LaunchAction>
+  <ProfileAction buildConfiguration="Release">
+    <BuildableProductRunnable runnableDebuggingMode="0">
+      <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="414F7B95BB4BF60D6D081AF2" BlueprintName="SpaceRacer" BuildableName="SpaceRacer.app" ReferencedContainer="container:Space Racer.xcodeproj" />
+    </BuildableProductRunnable>
+  </ProfileAction>
+  <AnalyzeAction buildConfiguration="Debug" />
+  <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES" />
+</Scheme>
